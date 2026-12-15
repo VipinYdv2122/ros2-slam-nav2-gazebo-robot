@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="diff_drive_bot">
+
+  <xacro:include filename="$(find diff_drive_bot)/urdf/chassis_and_wheels.xacro"/>
+  <xacro:include filename="$(find diff_drive_bot)/urdf/sensors.xacro"/>
+  <xacro:include filename="$(find diff_drive_bot)/urdf/gazebo_control.xacro"/>
+
+</robot>
